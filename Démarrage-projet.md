@@ -74,4 +74,69 @@ python src/main.py
 
 Voilà, c’est le workflow simple après un pull du repo
 
+
+## 10) Lancer l'interface graphique Tkinter
+
+L'application utilise **Tkinter** pour son interface graphique. Elle permet de sélectionner une devise, charger une photographie et visualiser les résultats de l'analyse.
+
+### Installer Tkinter
+
+Sous Linux Mint / Ubuntu, installer Tkinter si ce n'est pas déjà fait :
+
+```bash
+sudo apt install python3-tk
+```
+
+Pour vérifier que Tkinter fonctionne :
+
+```bash
+python -m tkinter
+```
+
+Une petite fenêtre de test devrait s'ouvrir.
+
+### Lancer l'interface
+
+Depuis la racine du projet, avec le venv activé :
+
+```bash
+python -m src.main
+```
+
+Une fenêtre graphique s'ouvre et permet de :
+
+1. Sélectionner une devise (EUR ou TWD).
+2. Choisir une photographie dans le dossier correspondant.
+3. Visualiser l'image sélectionnée.
+4. Lancer l'analyse de l'image.
+5. Consulter les résultats du traitement.
+
+### Dossiers des images
+
+Les photographies doivent être placées dans les dossiers suivants :
+
+- **EUR** : `data/raw/EUR/`
+- **TWD** : `data/raw/TWD/`
+
+Le programme ouvre automatiquement le dossier correspondant à la devise sélectionnée.
+
+**Remarque :** le traitement d'image n'est pas encore implémenté. Le bouton d'analyse sera opérationnel lors des prochaines étapes du projet.
+
+### Workflow rapide
+
+```bash
+cd chemin/Signaux3Pieces
+source .venv/bin/activate
+python -m src.main
+```
+
+Pour quitter l'application, fermer simplement la fenêtre Tkinter.
+
+Une fois terminé :
+
+```bash
+deactivate
+```
+
+
 >> réécris azvec gpt pour structurer
