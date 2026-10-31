@@ -73,3 +73,5 @@ python src/main.py
 ```
 
 Voilà, c’est le workflow simple après un pull du repo
+
+>> réécris azvec gpt pour structurer
